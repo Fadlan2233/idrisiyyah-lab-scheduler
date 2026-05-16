@@ -1,0 +1,378 @@
+{
+  "institusi": "Pondok Pesantren Idrisiyyah Putra",
+  "berlaku_mulai": "2026-05-02",
+  "waktu_sesi": {
+    "1": "07:30 - 08:05",
+    "2": "08:05 - 08:40",
+    "3": "08:40 - 09:15",
+    "4": "09:15 - 09:50",
+    "5": "10:10 - 10:45",
+    "6": "10:45 - 11:20",
+    "7": "11:20 - 11:55",
+    "8": "13:15 - 13:50",
+    "9": "13:50 - 14:25"
+  },
+  "jadwal_lab": {
+    "Sabtu": {
+      "LAB 1": [
+        {
+          "sesi_mulai": 2, "sesi_selesai": 3,
+          "waktu_mulai": "08:05", "waktu_selesai": "09:15",
+          "kelas": "II BS 2",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 4, "sesi_selesai": 5,
+          "waktu_mulai": "09:15", "waktu_selesai": "10:45",
+          "kelas": "III BS 2",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "I TS",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "II BS 1",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        }
+      ],
+      "LAB 2": [
+        {
+          "sesi_mulai": 3, "sesi_selesai": 4,
+          "waktu_mulai": "08:40", "waktu_selesai": "09:50",
+          "kelas": "IV KR",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Lathif, S.Pd."
+        },
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "VI AKL",
+          "mata_pelajaran": "Komputer Akuntansi",
+          "guru": "Farrouq Hamzah, S.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "IV SB",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Lathif, S.Pd."
+        }
+      ],
+      "LAB TI": [
+        {
+          "sesi_mulai": 5, "sesi_selesai": 7,
+          "waktu_mulai": "10:10", "waktu_selesai": "11:55",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Keamanan Jaringan",
+          "guru": "Yusuf Burhani, S.Pd., S.Kom."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Administrasi Sistem Jaringan",
+          "guru": "M. Rafi Arrohman, S.Ag."
+        }
+      ]
+    },
+    "Ahad": {
+      "LAB 1": [
+        {
+          "sesi_mulai": 2, "sesi_selesai": 4,
+          "waktu_mulai": "08:05", "waktu_selesai": "09:50",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Kreatif Inovasi dan Kewirausahaan",
+          "guru": "Fahmi Mubarak, S.Ag."
+        },
+        {
+          "sesi_mulai": 5, "sesi_selesai": 7,
+          "waktu_mulai": "10:10", "waktu_selesai": "11:55",
+          "kelas": "IV TJKT",
+          "mata_pelajaran": "Design Grafis",
+          "guru": "Fahmi Mubarak, S.Ag."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "IV TJKT",
+          "mata_pelajaran": "Design Grafis",
+          "guru": "Fahmi Mubarak, S.Ag."
+        }
+      ],
+      "LAB 2": [
+        {
+          "sesi_mulai": 4, "sesi_selesai": 5,
+          "waktu_mulai": "09:15", "waktu_selesai": "10:45",
+          "kelas": "V ST",
+          "mata_pelajaran": "Informatika",
+          "guru": "Agus Nur Slamet, A.Md."
+        },
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "IV ST",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Lathif, S.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "V KR",
+          "mata_pelajaran": "Informatika",
+          "guru": "Agus Nur Slamet, A.Md."
+        }
+      ],
+      "LAB TI": [
+        {
+          "sesi_mulai": 6, "sesi_selesai": 9,
+          "waktu_mulai": "10:45", "waktu_selesai": "14:25",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Pemrograman Web",
+          "guru": "Alipia Maulana Ibrahim, Amd. Kom"
+        }
+      ]
+    },
+    "Senin": {
+      "LAB 1": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 2,
+          "waktu_mulai": "07:30", "waktu_selesai": "08:40",
+          "kelas": "III BS 1",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 3, "sesi_selesai": 4,
+          "waktu_mulai": "08:40", "waktu_selesai": "09:50",
+          "kelas": "III TS",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "II KR",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "V AKL",
+          "mata_pelajaran": "Digital Marketing",
+          "guru": "Fahmi Mubarak, S.Ag."
+        }
+      ],
+      "LAB 2": [
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "V AKL",
+          "mata_pelajaran": "Komputer Akuntansi",
+          "guru": "Farrouq Hamzah, S.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "VI ST",
+          "mata_pelajaran": "Informatika",
+          "guru": "Farid Hamzah, S.Kom"
+        }
+      ],
+      "LAB TI": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 2,
+          "waktu_mulai": "07:30", "waktu_selesai": "08:40",
+          "kelas": "IV TJKT",
+          "mata_pelajaran": "Pemrograman Web",
+          "guru": "Yusuf Burhani, S.Pd., S.Kom."
+        },
+        {
+          "sesi_mulai": 3, "sesi_selesai": 4,
+          "waktu_mulai": "08:40", "waktu_selesai": "09:50",
+          "kelas": "IV TJKT",
+          "mata_pelajaran": "Sistem Komputer",
+          "guru": "Yusuf Burhani, S.Pd., S.Kom."
+        },
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Teknologi Jaringan Kabel dan Nirkabel",
+          "guru": "Hilman Muttaqin, M.Kom."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Teknologi Jaringan Kabel dan Nirkabel",
+          "guru": "Hilman Muttaqin, M.Kom."
+        }
+      ]
+    },
+    "Selasa": {
+      "LAB 1": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 3,
+          "waktu_mulai": "07:30", "waktu_selesai": "09:15",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Kreatif Inovasi dan Kewirausahaan",
+          "guru": "Fahmi Mubarak, S.Ag."
+        },
+        {
+          "sesi_mulai": 4, "sesi_selesai": 5,
+          "waktu_mulai": "09:15", "waktu_selesai": "10:45",
+          "kelas": "I BS 1",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 6, "sesi_selesai": 7,
+          "waktu_mulai": "10:45", "waktu_selesai": "11:55",
+          "kelas": "I KR 2",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "I KR 1",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        }
+      ],
+      "LAB 2": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 2,
+          "waktu_mulai": "07:30", "waktu_selesai": "08:40",
+          "kelas": "V SB",
+          "mata_pelajaran": "Informatika",
+          "guru": "Agus Nur Slamet, A.Md."
+        },
+        {
+          "sesi_mulai": 3, "sesi_selesai": 5,
+          "waktu_mulai": "08:40", "waktu_selesai": "10:45",
+          "kelas": "V AKL",
+          "mata_pelajaran": "Komputer Akuntansi",
+          "guru": "Farrouq Hamzah, S.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "VI AKL",
+          "mata_pelajaran": "Digital Marketing",
+          "guru": "Fahmi Mubarak, S.Ag."
+        }
+      ],
+      "LAB TI": [
+        {
+          "sesi_mulai": 4, "sesi_selesai": 5,
+          "waktu_mulai": "09:15", "waktu_selesai": "10:45",
+          "kelas": "V TJKT",
+          "mata_pelajaran": "Perencanaan dan Pengalamatan Jaringan",
+          "guru": "Yusuf Burhani, S.Pd., S.Kom."
+        }
+      ]
+    },
+    "Rabu": {
+      "LAB 1": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 2,
+          "waktu_mulai": "07:30", "waktu_selesai": "08:40",
+          "kelas": "III KR",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 3, "sesi_selesai": 5,
+          "waktu_mulai": "08:40", "waktu_selesai": "10:45",
+          "kelas": "IV TJKT",
+          "mata_pelajaran": "Design Grafis",
+          "guru": "Fahmi Mubarak, S.Ag."
+        },
+        {
+          "sesi_mulai": 7, "sesi_selesai": 9,
+          "waktu_mulai": "11:20", "waktu_selesai": "14:25",
+          "kelas": "VI AKL",
+          "mata_pelajaran": "Digital Marketing",
+          "guru": "Fahmi Mubarak, S.Ag."
+        }
+      ],
+      "LAB 2": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 2,
+          "waktu_mulai": "07:30", "waktu_selesai": "08:40",
+          "kelas": "VI KR",
+          "mata_pelajaran": "Informatika",
+          "guru": "Farid Hamzah, S.Kom"
+        },
+        {
+          "sesi_mulai": 3, "sesi_selesai": 5,
+          "waktu_mulai": "08:40", "waktu_selesai": "10:45",
+          "kelas": "VI SB",
+          "mata_pelajaran": "Informatika",
+          "guru": "Farid Hamzah, S.Kom"
+        },
+        {
+          "sesi_mulai": 7, "sesi_selesai": 9,
+          "waktu_mulai": "11:20", "waktu_selesai": "14:25",
+          "kelas": "IV TJKT",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Lathif, S.Pd."
+        }
+      ],
+      "LAB TI": []
+    },
+    "Kamis": {
+      "LAB 1": [
+        {
+          "sesi_mulai": 5, "sesi_selesai": 6,
+          "waktu_mulai": "10:10", "waktu_selesai": "11:20",
+          "kelas": "I BS 2",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        },
+        {
+          "sesi_mulai": 8, "sesi_selesai": 9,
+          "waktu_mulai": "13:15", "waktu_selesai": "14:25",
+          "kelas": "II TS",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Rochim, S.T., M.Pd."
+        }
+      ],
+      "LAB 2": [
+        {
+          "sesi_mulai": 1, "sesi_selesai": 3,
+          "waktu_mulai": "07:30", "waktu_selesai": "09:15",
+          "kelas": "IV AKL",
+          "mata_pelajaran": "Informatika",
+          "guru": "Abdul Lathif, S.Pd."
+        },
+        {
+          "sesi_mulai": 5, "sesi_selesai": 6,
+          "waktu_mulai": "10:10", "waktu_selesai": "11:20",
+          "kelas": "VI AKL",
+          "mata_pelajaran": "Komputer Akuntansi",
+          "guru": "Farrouq Hamzah, S.Pd."
+        },
+        {
+          "sesi_mulai": 7, "sesi_selesai": 9,
+          "waktu_mulai": "11:20", "waktu_selesai": "14:25",
+          "kelas": "IV AKL",
+          "mata_pelajaran": "Spreadsheet",
+          "guru": "Rizky M.Nur Syiroj, S.M."
+        }
+      ],
+      "LAB TI": []
+    }
+  }
+}
